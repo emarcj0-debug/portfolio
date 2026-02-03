@@ -27,7 +27,7 @@ A modern, responsive portfolio showcasing my work as a UI/UX Designer and Front-
 
 ## 🚀 Live Demo
 
-Visit the live portfolio: [Your Portfolio URL]
+Visit the live portfolio: https://emarcj0-debug.github.io/portfolio
 
 ## 📧 Contact
 
